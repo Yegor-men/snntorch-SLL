@@ -1,2 +1,2 @@
-# snntorch-SLL
-An attempt to get single lifetime learning (SLL) with the use of snntorch
+# SLL
+Models which train in a single lifetime (SNNs, RTRL/e-prop, R-STDP, etc.)
